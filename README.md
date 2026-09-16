@@ -2,7 +2,7 @@
 
 Sitio de seis páginas para **MINT Medellín**, apart-hotel en construcción en El Tesoro, El Poblado.
 
-🔗 **Ver el sitio:** *(pendiente de publicar)*
+🔗 **Ver el sitio:** <https://bayronlondonoc.github.io/mint-medellin/>
 
 ## Qué es
 
@@ -52,3 +52,7 @@ Las imágenes de los apartamentos son renders del proyecto en construcción, se�
 15 imágenes son renders propios de MINT Medellín. Tres son de repositorios libres (Openverse y Wikimedia Commons) y están acreditadas con autor y licencia en el pie de cada página; el detalle está en [`assets/credits.json`](assets/credits.json). El mapa usa OpenStreetMap con su atribución ODbL.
 
 Tipografías: Cormorant Garamond, Jost y JetBrains Mono (Google Fonts, licencia OFL 1.1). Animaciones con GSAP 3.13.
+
+---
+
+*Esta copia en GitHub Pages es una vista previa. Las etiquetas `canonical` de cada página apuntan a `mintmedellin.com`, así que no compite con el sitio oficial en los buscadores.*
