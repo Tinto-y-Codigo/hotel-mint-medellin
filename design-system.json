@@ -1,0 +1,108 @@
+{
+  "project": "MINT Medellín",
+  "industry": "hotel / apart-hotel de lujo",
+  "built_date": "2026-09-16",
+  "input_mode": "B — extracción desde mintmedellin.com + muestreo de color de sus assets",
+
+  "archetype": "02 Editorial Dark",
+  "ui_style": "Exaggerated Minimalism + Dark Mode (OLED)",
+  "wow_recipe": "R2 — Lujo Silencioso",
+  "ambition": "ALTA",
+
+  "palette": {
+    "family": "Carbón frío + menta",
+    "bg": "#0B0D0F",
+    "bg_2": "#12151A",
+    "bg_3": "#191E25",
+    "ink": "#F2F4EF",
+    "ink_2": "rgba(242,244,239,.64)",
+    "ink_3": "rgba(242,244,239,.40)",
+    "ink_4": "rgba(242,244,239,.22)",
+    "accent": "#5BD9A9",
+    "accent_2": "#2E8F6E",
+    "line": "rgba(242,244,239,.11)",
+    "line_strong": "rgba(242,244,239,.22)",
+    "source": "Menta muestreada del logotipo original (#5BD9A9 / #6CE5B8 / #6CD3AF). Carbón derivado de los fondos de marca #1F212D / #191C25 / #14151A, enfriado y oscurecido a OLED."
+  },
+
+  "typography": {
+    "pairing": "Cormorant Garamond 300 + Jost + JetBrains Mono",
+    "display": "\"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+    "sans": "Jost, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+    "signature": "TY2 — eyebrow en mono versalita con tracking .3em y filete menta, sobre titular Cormorant 300 de gran tamaño",
+    "note": "El sitio original usaba solo Roboto. Se reemplaza: el wordmark de MINT es una didona ligera de tracking amplio, y Cormorant 300 es su equivalente web."
+  },
+
+  "sections": {
+    "hero": "H8",
+    "intro": "I4",
+    "rooms": "R5",
+    "experiences": "E1",
+    "trust": "T5",
+    "location": "L1",
+    "faq": "F1",
+    "cta": "C3",
+    "footer": "FT2"
+  },
+  "typo_signature": "TY2",
+  "signature_moment": "M6",
+  "signature_effect": "Hero sticky que crece de tarjeta a pantalla completa",
+  "hero_topology": "Sticky reveal — la imagen crece hasta llenar el viewport mientras el titular sube",
+
+  "effects": [
+    "Cortina de transición entre páginas (menta, con el wordmark)",
+    "Cursor personalizado con mix-blend-mode difference",
+    "Reveal por IntersectionObserver con stagger por data-d",
+    "Hero H8 con ScrollTrigger scrub 0.6",
+    "Botones magnéticos con lerp en rAF"
+  ],
+
+  "structure": {
+    "type": "multi-página",
+    "pages": ["index.html", "apartamentos.html", "servicios.html", "galeria.html", "ubicacion.html", "contacto.html"]
+  },
+
+  "breakpoints": [540, 720, 960, 1280, 1600],
+  "easings": {
+    "ease_out": "cubic-bezier(.16,1,.3,1)",
+    "ease_io": "cubic-bezier(.65,0,.35,1)",
+    "gsap": "expo.out"
+  },
+
+  "anti_patterns_evitados": [
+    "Carrusel de habitaciones con flechas",
+    "Motor de reservas de terceros incrustado en el hero",
+    "Fotos de stock de interiores de hotel (el edificio aún no existe: se usan solo renders propios)",
+    "Contenido de inversión (TIR, Deloitte, estructura Delaware) del sitio original — es material para inversionistas, no para huéspedes",
+    "Gatear micro-interacciones con prefers-reduced-motion"
+  ],
+
+  "placeholders_por_confirmar": [
+    "Áreas en m² de los cuatro formatos (96 / 128 / 168 / 215)",
+    "Capacidades de huéspedes (4–6 / 6–8 / 8–10 / 10–12)",
+    "Número de baños por formato",
+    "Tarifas por noche y por temporada",
+    "Fecha exacta de apertura",
+    "Dirección exacta y coordenadas finales (hoy: 6.1975, −75.5575 aproximadas a El Tesoro)",
+    "Horario real de atención y del rooftop",
+    "Política de mascotas, cancelación y formas de pago"
+  ],
+
+  "assets": {
+    "format": "WebP único",
+    "count": 18,
+    "max_width": 2000,
+    "quality": 78,
+    "pipeline": "ffmpeg + libwebp (sin Python en este equipo)",
+    "credits_file": "assets/credits.json"
+  },
+
+  "copy_phrases_used": [
+    "El valle entero cabe en una ventana",
+    "Once niveles sobre el bosque de El Tesoro",
+    "Aquí no se reserva una habitación",
+    "Llegar arriba toma once pisos",
+    "El Poblado empieza cuatro minutos abajo"
+  ]
+}

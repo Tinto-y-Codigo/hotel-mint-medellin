@@ -1,0 +1,10 @@
+# Originales sin optimizar (26 MB). Las versiones WebP servidas están en assets/img/
+assets/photos/source/
+
+# Configuración local del entorno de trabajo
+.claude/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

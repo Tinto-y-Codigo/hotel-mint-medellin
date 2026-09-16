@@ -1,0 +1,67 @@
+{
+  "project": "MINT Medellín",
+  "updated": "2026-09-16",
+  "note": "Los archivos marcados como 'render' son imágenes del proyecto MINT Medellín, tomadas de su material propio. Los marcados como 'stock' provienen de repositorios de imágenes libres y están acreditados en el pie de página de todas las páginas del sitio.",
+  "renders": [
+    "rooftop-pano.webp",
+    "rooftop-piscina.webp",
+    "rooftop-tarde.webp",
+    "rooftop-terraza.webp",
+    "rooftop-noche.webp",
+    "rooftop-gimnasio.webp",
+    "torre-aerea.webp",
+    "torre-bosque.webp",
+    "torre-cenital.webp",
+    "torre.webp",
+    "acceso.webp",
+    "lobby.webp",
+    "lobby-recepcion.webp",
+    "lobby-lounge.webp",
+    "apartamento-sala.webp"
+  ],
+  "stock": [
+    {
+      "file": "mde-poblado.webp",
+      "title": "El Poblado, Medellín",
+      "author": "william gil",
+      "source": "Openverse / Flickr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "used_in": ["index.html", "ubicacion.html", "galeria.html"]
+    },
+    {
+      "file": "mde-poblado2.webp",
+      "title": "El Poblado neighborhood",
+      "author": "CONOCER (Wikivoyage)",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "used_in": ["ubicacion.html", "galeria.html"]
+    },
+    {
+      "file": "mde-guatape.webp",
+      "title": "Aerial view at Guatapé, Antioquia, Colombia",
+      "author": "Vincent Lefèvre",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "used_in": ["servicios.html", "galeria.html"]
+    }
+  ],
+  "map": {
+    "provider": "OpenStreetMap",
+    "attribution": "© colaboradores de OpenStreetMap",
+    "license": "ODbL",
+    "license_url": "https://opendatacommons.org/licenses/odbl/",
+    "used_in": ["ubicacion.html"]
+  },
+  "fonts": [
+    { "name": "Cormorant Garamond", "source": "Google Fonts", "license": "SIL Open Font License 1.1" },
+    { "name": "Jost", "source": "Google Fonts", "license": "SIL Open Font License 1.1" },
+    { "name": "JetBrains Mono", "source": "Google Fonts", "license": "SIL Open Font License 1.1" }
+  ],
+  "libraries": [
+    { "name": "GSAP", "version": "3.13", "license": "GSAP Standard License (uso comercial permitido en sitios web)" },
+    { "name": "ScrollTrigger", "version": "3.13", "license": "GSAP Standard License" }
+  ]
+}
