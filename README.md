@@ -2,7 +2,7 @@
 
 Sitio de seis páginas para **MINT Medellín**, apart-hotel en construcción en El Tesoro, El Poblado.
 
-🔗 **Ver el sitio:** <https://bayronlondonoc.github.io/mint-medellin/>
+🔗 **Ver el sitio:** <https://bayronlondonoc.github.io/hotel-mint-medellin/>
 
 ## Qué es
 
